@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Son Chomraoen | Aspiring Software Engineer</title>
+<meta name="description" content="Portfolio of Son Chomraoen, a Computer Science student and frontend developer in Cambodia.">
+<meta property="og:title" content="Son Chomraoen | Portfolio">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader" aria-hidden="true">SC</div>
+<div id="progress"></div>
+<header id="nav">
+  <a class="logo" href="#home" aria-label="Home">&lt;<span>SC<span class="dot"> /&gt;</span></span></a>
+  <button id="menu" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  <nav id="links">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" aria-label="Switch light or dark theme"><i class="fa-solid fa-circle-half-stroke"></i></button>
+</header>
+<main>
+<section id="home" class="hero">
+  <div>
+    <p class="eyebrow">Hi, I'm</p>
+    <h1>Son Chomraoen</h1>
+    <h2>Aspiring Software Engineer</h2>
+    <p class="typing"><span id="typed">Frontend Developer</span></p>
+    <p class="muted">Computer Science student at RUPP focused on responsive web engineering, clear UI architecture, and maintainable code.</p>
+    <p class="row"><a class="btn solid" href="#projects">View Projects</a><button class="btn" id="cv">Download CV</button></p>
+    <div class="socials"></div>
+  </div>
+<div class="avatar-wrap">
+  <div class="avatar">
+    <span class="avatar-fallback">SC</span>
+    <img src="assets/images/profile.png" alt="Son Chomraoen" onload="this.previousElementSibling.remove()" onerror="this.remove()">
+  </div>
+  <span class="status-pill"><i class="fa-solid fa-circle"></i> Open to internships</span>
+</div>
+</section>
+
+<section id="about">
+  <div class="section-head"><span>01</span><h2>About</h2></div>
+  <div class="grid">
+    <div class="card reveal"><h3>Background</h3><p>Computer Science student at the Royal University of Phnom Penh building foundations in algorithms and software design.</p></div>
+    <div class="card reveal"><h3>Engineering Approach</h3><p>Turning specs into accessible, fast interfaces with disciplined layout structure and pragmatic tooling.</p></div>
+    <div class="card reveal"><h3>Target Role</h3><p>Frontend engineering internship or junior software developer role with strong code review culture.</p></div>
+  </div>
+  <div class="stats" id="stats"></div>
+</section>
+
+<section id="skills">
+  <div class="section-head"><span>02</span><h2>Technical Skills</h2></div>
+  <div class="grid" id="skillGrid"></div>
+</section>
+
+<section id="projects">
+  <div class="section-head"><span>03</span><h2>Selected Work</h2></div>
+  <div class="row" id="filters"></div>
+  <div class="grid" id="projectGrid"></div>
+</section>
+
+<section id="education">
+  <div class="section-head"><span>04</span><h2>Education &amp; Track</h2></div>
+  <ol class="timeline">
+    <li class="reveal">
+      <div class="edu-top">
+        <h3>Royal University of Phnom Penh</h3>
+        <span class="edu-meta">Phnom Penh · In Progress</span>
+      </div>
+      <p>B.Sc. in Computer Science — core coursework in algorithms, data structures, systems, and software engineering.</p>
+    </li>
+    <li class="reveal">
+      <div class="edu-top">
+        <h3>Core Programming Foundations</h3>
+        <span class="edu-meta">Java · C · C++ · C#</span>
+      </div>
+      <p>Object-oriented design, problem solving, procedural logic, and memory/runtime fundamentals.</p>
+    </li>
+    <li class="reveal">
+      <div class="edu-top">
+        <h3>Frontend &amp; Web Engineering</h3>
+        <span class="edu-meta">React.js · TypeScript/JS · CSS</span>
+      </div>
+      <p>Responsive UI architecture, component state, accessibility, and modern utility/CSS workflows.</p>
+    </li>
+    <li class="reveal">
+      <div class="edu-top">
+        <h3>Applied Projects &amp; Deployment</h3>
+        <span class="edu-meta">Git · GitHub · Vercel</span>
+      </div>
+      <p>Shipping production-style demos (such as AURA) with iterative layout, performance, and UX polish.</p>
+    </li>
+    <li class="reveal">
+      <div class="edu-top">
+        <h3>Courses &amp; Certifications</h3>
+        <span class="edu-meta">Credentials</span>
+      </div>
+      <p>Add verified coursework, networking/cloud tracks, and completion dates as you earn them.</p>
+    </li>
+  </ol>
+</section>
+
+<section id="services">
+  <div class="section-head"><span>05</span><h2>Capabilities</h2></div>
+  <div class="grid" id="serviceGrid"></div>
+</section>
+
+<section id="contact">
+  <div class="section-head"><span>06</span><h2>Contact</h2></div>
+  <form id="form" class="card" novalidate>
+    <label>Name<input name="name" autocomplete="name" placeholder="Your full name"></label>
+    <label>Email<input name="email" type="email" autocomplete="email" placeholder="you@domain.com"></label>
+    <label>Subject<input name="subject" placeholder="Role, project, or inquiry"></label>
+    <label>Message<textarea name="message" rows="5" placeholder="Share scope, timeline, or context..."></textarea></label>
+    <p id="status" role="status"></p>
+    <button class="btn solid">Send Message</button>
+    <small class="muted">Opens your default mail client directly; no data is stored server-side.</small>
+  </form>
+  <div class="socials"></div>
+</section>
+</main>
+<footer>© <span id="year"></span> Son Chomraoen</footer>
+<a id="top" href="#home" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+<div id="toast" role="status"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
